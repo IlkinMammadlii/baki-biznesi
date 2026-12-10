@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#0f2a2e"/>
+  <path d="M176 210h160c0 0 6 120-80 132-86-12-80-132-80-132z" fill="#f4b740"/>
+  <path d="M190 342h132l-10 22H200z" fill="#f4b740"/>
+  <path d="M226 150c-14 18 14 28 0 46M266 140c-14 20 14 30 0 52M306 150c-14 18 14 28 0 46" stroke="#fbf5ea" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <text x="256" y="440" font-family="system-ui, sans-serif" font-size="62" font-weight="800" fill="#fbf5ea" text-anchor="middle">₼</text>
+</svg>
